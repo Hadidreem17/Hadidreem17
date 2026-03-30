@@ -42,7 +42,7 @@ At HackYourFuture, I am following a structured program:
 
 ## 📂 Projects
 
-###  BiCycleL
+### 🚲 BiCycleL
 A full-stack marketplace web application built with the MERN stack that connects buyers and sellers of second-hand bikes, featuring real-time chat and secure user authentication.
 
 ### 🌤️ Weather Outfit App
